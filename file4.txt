@@ -1,0 +1,4 @@
+Git is not just a version control system—it’s the backbone of collaboration.
+With commits, branches, and merges, developers work together seamlessly,
+tracking changes, rolling back mistakes, and building software efficiently.
+Learning Git is learning the language of modern development.
